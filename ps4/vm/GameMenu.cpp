@@ -852,6 +852,15 @@ namespace PS4GameMenu
 				Threading::Sleep(16);
 				continue;
 			}
+			// R3: boot the PS2 BIOS without a disc (language, clock, memory cards).
+			if (pressed & ORBIS_PAD_BUTTON_R3)
+			{
+				path.clear();
+				platform = GamePlatform::Unknown;
+				start = true;
+				ProbeLog("Game menu: booting BIOS without disc\n");
+				break;
+			}
 			if ((pressed & ORBIS_PAD_BUTTON_TRIANGLE) && view == LibraryView::Disc)
 				probe_disc(false);
 			else if (pressed & ORBIS_PAD_BUTTON_TRIANGLE)
