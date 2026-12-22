@@ -1,4 +1,5 @@
 name: Build PS4SX2
+# BIOS no-disc shortcut build trigger
 
 on:
   workflow_dispatch:
